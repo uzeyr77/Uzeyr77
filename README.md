@@ -25,6 +25,6 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,c,react,nextjs,nodejs,expressjs,flask,postgres,mongodb,supabase,azure,githubactions,git,linux&theme=dark&perline=9" alt="My tech stack" />
+    <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,c,nodejs,expressjs,flask,postgres,mongodb,supabase,azure,githubactions,git,linux&theme=dark&perline=9" alt="My tech stack" />
   </a>
 </p>
